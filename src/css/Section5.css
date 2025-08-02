@@ -1,0 +1,14 @@
+@keyframes floatFrontBack {
+  0%, 100% {
+    transform: translate3d(-19.7px, -19.7px, 0) scale3d(0.901, 0.901, 1);
+  }
+  50% {
+    transform: translate3d(-24px, -24px, 10px) scale3d(0.94, 0.94, 1);
+  }
+}
+
+.animate-floatFrontBack {
+  animation: floatFrontBack 4s ease-in-out infinite;
+  will-change: transform;
+  transform-style: preserve-3d;
+}
