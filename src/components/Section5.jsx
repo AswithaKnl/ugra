@@ -37,7 +37,7 @@ function Section5() {
           Connect with Ugra today to start building a powerful, effective online presence. Our expert team is ready to deliver outstanding results tailored for your success.
         </p>
        <Link
-          to="/contact"
+          to="/contact" id="contact-form"
           className="inline-block bg-[#ecf86e] text-[#053d33] font-geist font-bold transition-colors duration-300 rounded px-8 py-4"
         >
           Get started now

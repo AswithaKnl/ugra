@@ -70,7 +70,7 @@ export default function ContactForm() {
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
       viewport={{ once: false, amount: 0.2 }}
-      className="p-6 sm:p-8 rounded-md max-w-6xl mx-auto"
+      className="p-6 sm:p-8 rounded-md max-w-6xl mx-auto" id="contact-form"
     >
       <h2 className="text-[40px] sm:text-[50px] font-geist font-extrabold text-center text-[#043c33] mb-6">
         Do you have questions?

@@ -1,7 +1,7 @@
 // components/Navbar.jsx
 import React, { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import logo from "../assets/logoo.svg";
+import logo from "../assets/loogo.svg";
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -47,7 +47,7 @@ function Navbar() {
     if (isHomePage) {
       const section = document.getElementById(id);
       if (section) {
-        section.scrollIntoView({ behavior: "smooth" });
+        section.scrollIntoView({ behavior: "smooth", block: "start" });
       } else {
         navigate(id === "home" ? "/" : `/${id}`);
       }
@@ -69,7 +69,7 @@ function Navbar() {
           {/* Logo */}
           <div className="flex-shrink-0">
             <Link to="/">
-              <img src={logo} alt="Logo" className="h-8 w-auto" loading="lazy" />
+              <img src={logo} alt="Logo" className="h-10 w-auto" loading="lazy" />
             </Link>
           </div>
 

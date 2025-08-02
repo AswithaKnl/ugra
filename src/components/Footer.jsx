@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import flogo from '../assets/logoo.svg';
+import flogo from '../assets/loogo.svg';
 
 function Footer() {
   const fadeRef = useRef(null);

@@ -1,76 +1,14 @@
-@font-face {
-  font-family: Geist;
-  src: url(../src/assets/fonts/Geist-Regular.ttf);
-  src: url(../src/assets/fonts/Geist-Black.ttf);
-  src: url(../src/assets/fonts/Geist-Bold.ttf);
-  src: url(../src/assets/fonts/Geist-ExtraBold.ttf);
-  src: url(../src/assets/fonts/Geist-ExtraLight.ttf);
-  src: url(../src/assets/fonts/Geist-Light.ttf);
-  src: url(../src/assets/fonts/Geist-Medium.ttf);
-  src: url(../src/assets/fonts/Geist-SemiBold.ttf);
-  src: url(../src/assets/fonts/Geist-Thin.ttf);
-}
+@import "tailwindcss";
+
 @theme {
   --font-geist: Geist, "sans-serif";
 }
-@import "tailwindcss";
 
 html {
   scroll-behavior: smooth;
 }
 
-.animate-slideRightLeft {
-  animation: slideRightLeft 4s ease-in-out infinite;
-}
-@keyframes slideRightLeftOffset {
-  0%, 100% {
-    transform: translateX(110px);
-  }
-  50% {
-    transform: translateX(125px);
-  }
-}
 
-@keyframes slideRightLeftOffset2 {
-  0%, 100% {
-    transform: translateX(38px);
-  }
-  50% {
-    transform: translateX(53px);
-  }
-}
-@keyframes jump-in {
-  0% {
-    transform: translateY(50px);
-    opacity: 0;
-  }
-  50% {
-    transform: translateY(-20px);
-    opacity: 1;
-  }
-  100% {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
-
-.animate-jump-in {
-  animation: jump-in 0.6s ease-out forwards;
-}
-@keyframes fadeSlideUp {
-  0% {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.animate-fade-slide-up {
-  animation: fadeSlideUp 0.6s ease-out forwards;
-}
 @font-face {
   font-family: 'Geist';
   src: url('../src/assets/fonts/Geist-Thin.ttf') format('truetype');
@@ -133,6 +71,61 @@ html {
   font-weight: 900;
   font-style: normal;
 }
+
+
+.animate-slideRightLeft {
+  animation: slideRightLeft 4s ease-in-out infinite;
+}
+@keyframes slideRightLeftOffset {
+  0%, 100% {
+    transform: translateX(110px);
+  }
+  50% {
+    transform: translateX(125px);
+  }
+}
+
+@keyframes slideRightLeftOffset2 {
+  0%, 100% {
+    transform: translateX(38px);
+  }
+  50% {
+    transform: translateX(53px);
+  }
+}
+@keyframes jump-in {
+  0% {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  50% {
+    transform: translateY(-20px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-jump-in {
+  animation: jump-in 0.6s ease-out forwards;
+}
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 0.6s ease-out forwards;
+}
+
 @keyframes scroll {
   0% {
     transform: translateX(0);

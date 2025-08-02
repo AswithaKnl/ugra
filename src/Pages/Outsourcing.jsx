@@ -1,6 +1,12 @@
-import React from 'react'
+import React, { useEffect } from 'react';
+import AOS from 'aos';
+import 'aos/dist/aos.css';
 
 function Outsourcing() {
+  useEffect(() => {
+    AOS.init({ duration: 1000 });
+  }, []);
+
   return (
     <>
         <div className="pt-[100px]">
@@ -21,75 +27,61 @@ function Outsourcing() {
       </div>
 
       <section className="relative py-[80px] bg-white overflow-hidden">
-  <div className="container mx-auto px-4 lg:px-20 relative z-10">
-    <div className="grid md:grid-cols-2 gap-14 items-center">
-      
-      {/* LEFT CONTENT */}
-      <div>
-        <h2 className="text-4xl md:text-5xl font-extrabold text-[#043c33] mb-6 leading-tight font-geist">
-          Outsource Smarter with Ugra
-        </h2>
-        <p className="text-lg text-[#085c44] mb-8 leading-relaxed">
-          In a rapidly evolving digital economy, businesses need reliable outsourcing partners. Ugra delivers excellence through innovation, expertise, and efficiency.
-        </p>
+        <div className="container mx-auto px-4 lg:px-20 relative z-10">
+          <div className="grid md:grid-cols-2 gap-14 items-center">
 
-        <div className="space-y-6">
-          <div className="flex items-start gap-4">
-            <div className="w-10 h-10 bg-[#085c44] text-white rounded-full flex items-center justify-center text-xl font-bold shadow-md">
-              ✓
-            </div>
-            <div>
-              <h4 className="text-xl font-semibold text-[#043c33]">Advanced Technologies</h4>
-              <p className="text-[#085c44] text-base">
-                From AI to cloud access cutting-edge tools without the in-house cost.
+            {/* LEFT CONTENT */}
+            <div data-aos="fade-right">
+              <h2 className="text-4xl md:text-5xl font-extrabold text-[#043c33] mb-6 leading-tight font-geist">
+                Outsource Smarter with Ugra
+              </h2>
+              <p className="text-lg text-[#085c44] mb-8 leading-relaxed">
+                In a rapidly evolving digital economy, businesses need reliable outsourcing partners. Ugra delivers excellence through innovation, expertise, and efficiency.
               </p>
-            </div>
-          </div>
 
-          <div className="flex items-start gap-4">
-            <div className="w-10 h-10 bg-[#085c44] text-white rounded-full flex items-center justify-center text-xl font-bold shadow-md">
-              ✓
+              <div className="space-y-6">
+                {[
+                  {
+                    title: 'Advanced Technologies',
+                    desc: 'From AI to cloud access cutting-edge tools without the in-house cost.'
+                  },
+                  {
+                    title: 'Scalable Workforce',
+                    desc: 'Quickly scale up with highly skilled teams across domains and time zones.'
+                  },
+                  {
+                    title: 'Operational Efficiency',
+                    desc: 'Reduce operational load and focus on business growth while we manage execution.'
+                  }
+                ].map((item, idx) => (
+                  <div className="flex items-start gap-4" key={idx}>
+                    <div className="w-10 h-10 bg-[#085c44] text-white rounded-full flex items-center justify-center text-xl font-bold shadow-md">
+                      ✓
+                    </div>
+                    <div>
+                      <h4 className="text-xl font-semibold text-[#043c33]">{item.title}</h4>
+                      <p className="text-[#085c44] text-base">{item.desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
-            <div>
-              <h4 className="text-xl font-semibold text-[#043c33]">Scalable Workforce</h4>
-              <p className="text-[#085c44] text-base">
-                Quickly scale up with highly skilled teams across domains and time zones.
-              </p>
-            </div>
-          </div>
 
-          <div className="flex items-start gap-4">
-            <div className="w-10 h-10 bg-[#085c44] text-white rounded-full flex items-center justify-center text-xl font-bold shadow-md">
-              ✓
-            </div>
-            <div>
-              <h4 className="text-xl font-semibold text-[#043c33]">Operational Efficiency</h4>
-              <p className="text-[#085c44] text-base">
-                Reduce operational load and focus on business growth while we manage execution.
-              </p>
+            {/* RIGHT IMAGE */}
+            <div className="relative" data-aos="zoom-in">
+              <div className="bg-[#f6fefc] rounded-3xl shadow-xl overflow-hidden transform hover:scale-[1.02] transition-transform duration-300 ease-in-out">
+                <img
+                  src="https://cdn.prod.website-files.com/666c164de03583e77cb9f55a/666c2d9b3027a7d2c353328a_5f88153da274b542c53b1c48_Advantages-Of-Outsourcing-Web-Development.jpeg"
+                  alt="Outsourcing Illustration"
+                  className="object-cover w-full h-[400px]"
+                />
+              </div>
+              <div className="absolute -top-10 -left-10 w-32 h-32 bg-[#baf0e3] rounded-full blur-3xl opacity-50"></div>
+              <div className="absolute -bottom-10 -right-10 w-32 h-32 bg-[#d1f5ec] rounded-full blur-3xl opacity-50"></div>
             </div>
           </div>
         </div>
-      </div>
-
-      {/* RIGHT IMAGE */}
-      <div className="relative">
-        <div className="bg-[#f6fefc] rounded-3xl shadow-xl overflow-hidden transform hover:scale-[1.02] transition-transform duration-300 ease-in-out">
-          <img
-            src="https://cdn.prod.website-files.com/666c164de03583e77cb9f55a/666c2d9b3027a7d2c353328a_5f88153da274b542c53b1c48_Advantages-Of-Outsourcing-Web-Development.jpeg"
-            alt="Outsourcing Illustration"
-            className="object-cover w-full h-[400px]"
-          />
-        </div>
-        <div className="absolute -top-10 -left-10 w-32 h-32 bg-[#baf0e3] rounded-full blur-3xl opacity-50"></div>
-        <div className="absolute -bottom-10 -right-10 w-32 h-32 bg-[#d1f5ec] rounded-full blur-3xl opacity-50"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-
+      </section>
 
     </>
   )
